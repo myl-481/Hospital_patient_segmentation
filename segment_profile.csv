@@ -1,0 +1,5 @@
+segment,patients,pct_patients,pct_revenue,pct_visits,avg_los,bed_occupancy_pct,readmit_pct,avg_recency,avg_visits,avg_spend,growth
+Fading Regulars,8731,22.6,5.0,30.5,2.0,0.1,0.4,164.0,6.5,4864.4,-0.2
+High-Value Hospital Users,8759,22.7,91.3,45.3,4.1,20.8,16.4,121.6,9.7,88831.6,0.2
+Lapsed One-Timers,13379,34.7,1.9,12.9,2.8,0.1,0.0,372.9,1.8,1221.1,-0.2
+New & Growing,7699,20.0,1.8,11.4,2.1,0.0,0.0,71.8,2.8,2038.1,1.3

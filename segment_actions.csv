@@ -1,0 +1,5 @@
+segment,action,cost_formula,cost_inr,benefit_formula,benefit_inr_12m,target,bed_days_freed,payback_x,net_benefit
+High-Value Hospital Users,Post-discharge follow-up: 48-hour nurse call + 7-day review,"8,550 discharges × ₹350",2992347.0,"372 avoided readmissions × ₹44,517 × 60%",9933810.0,Readmission 16.4% → 12% in 6 months,1509.0,3.3,6941463.0
+Fading Regulars,WhatsApp recall (₹10) + ₹100 voucher only if they return,"8,731 × ₹10 + 1,310 returners × ₹100",218275.0,"1,310 × ₹2,540/yr × 40%",1330625.0,15% visit within 60 days (6 months),0.0,6.1,1112350.0
+New & Growing,Free BP + sugar screening and 3-month recall message,"7,699 × (₹5 + 40% × ₹80)",284863.0,"924 converts × ₹1,476 extra/yr × 40%",545380.0,12% reach 3+ visits/year (6 months),0.0,1.9,260517.0
+Lapsed One-Timers,Single automated SMS; stop manual outreach,"13,379 × ₹3",40137.0,401 returners × ₹705 × 40%,113120.0,3% return within 90 days,0.0,2.8,72983.0
